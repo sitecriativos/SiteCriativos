@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Site Criativos — Sites profissionais que vendem de verdade. Entrega rápida, design moderno e suporte contínuo. Escolha seu plano e comece hoje." />
+  <title>Site Criativos | Sites que Convertem — Do Zero ao Ar em Dias</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.0/css/all.min.css" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ░░░ BARRA DE URGÊNCIA ░░░ -->
+  <div class="urgency-bar" id="urgencyBar">
+    <div class="urgency-bar__inner">
+      <i class="fas fa-bolt"></i>
+      <span>⚡ Vagas limitadas este mês — <strong>3 clientes</strong> já entraram hoje. Garanta a sua agora.</span>
+      <button class="urgency-bar__close" onclick="document.getElementById('urgencyBar').style.display='none'" aria-label="Fechar">×</button>
+    </div>
+  </div>
+
+  <!-- ░░░ NAVBAR ░░░ -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#" class="navbar__logo">
+        <span class="logo-icon"><i class="fas fa-wand-magic-sparkles"></i></span>
+        <span class="logo-text">Site<strong>Criativos</strong></span>
+      </a>
+      <nav class="navbar__links" id="navLinks">
+        <a href="#dor">Por que você precisa</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#planos">Planos</a>
+        <a href="#portfolio">Portfólio</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a href="#planos" class="btn btn--primary navbar__cta">Ver Planos</a>
+      <button class="navbar__hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ░░░ HERO ░░░ -->
+    <section class="hero" id="hero">
+      <div class="hero__bg-grid"></div>
+      <div class="hero__orb hero__orb--1"></div>
+      <div class="hero__orb hero__orb--2"></div>
+      <div class="container hero__content">
+        <div class="hero__badge">
+          <span class="badge-dot"></span>
+          Especialistas em Sites que Vendem
+        </div>
+        <h1 class="hero__headline">
+          Seu negócio merece um site<br/>
+          <span class="gradient-text">que realmente vende.</span>
+        </h1>
+        <p class="hero__sub">
+          Enquanto você usa um site amador, seu concorrente está faturando.<br class="hide-mobile"/>
+          Criamos sites profissionais e landing pages de alta conversão — <strong>sem você precisar entender nada de tecnologia.</strong>
+        </p>
+        <div class="hero__social-proof">
+          <div class="avatars">
+            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Cliente" />
+            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Cliente" />
+            <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Cliente" />
+            <img src="https://randomuser.me/api/portraits/men/54.jpg" alt="Cliente" />
+            <img src="https://randomuser.me/api/portraits/women/26.jpg" alt="Cliente" />
+          </div>
+          <div class="hero__social-proof-text">
+            <div class="stars">★★★★★</div>
+            <span><strong>+200 negócios</strong> transformados em todo o Brasil</span>
+          </div>
+        </div>
+        <div class="hero__ctas">
+          <a href="#planos" class="btn btn--primary btn--lg pulse-btn">
+            <i class="fas fa-rocket"></i> Quero meu site agora
+          </a>
+          <a href="#como-funciona" class="btn btn--ghost btn--lg">
+            <i class="fas fa-play-circle"></i> Ver como funciona
+          </a>
+        </div>
+        <div class="hero__trust">
+          <span><i class="fas fa-shield-alt"></i> Garantia de 7 dias</span>
+          <span><i class="fas fa-clock"></i> Entrega em até 7 dias</span>
+          <span><i class="fas fa-headset"></i> Suporte incluso</span>
+        </div>
+      </div>
+      <!-- Mockup flutuante -->
+      <div class="hero__mockup-wrap container">
+        <div class="hero__mockup">
+          <div class="mockup-browser">
+            <div class="mockup-browser__bar">
+              <span></span><span></span><span></span>
+              <div class="mockup-browser__url">seusite.com.br</div>
+            </div>
+            <div class="mockup-browser__screen">
+              <div class="mockup-screen-content">
+                <div class="msc-nav"></div>
+                <div class="msc-hero">
+                  <div class="msc-h1"></div>
+                  <div class="msc-h2"></div>
+                  <div class="msc-btn"></div>
+                </div>
+                <div class="msc-cards">
+                  <div class="msc-card"></div>
+                  <div class="msc-card msc-card--highlight"></div>
+                  <div class="msc-card"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="mockup-phone">
+            <div class="mockup-phone__screen">
+              <div class="msp-header"></div>
+              <div class="msp-content">
+                <div class="msp-line"></div>
+                <div class="msp-line msp-line--short"></div>
+                <div class="msp-btn"></div>
+              </div>
+            </div>
+          </div>
+          <div class="mockup-badge mockup-badge--1">
+            <i class="fas fa-arrow-trend-up"></i>
+            <span>+340% conversões</span>
+          </div>
+          <div class="mockup-badge mockup-badge--2">
+            <i class="fas fa-star"></i>
+            <span>Design aprovado</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░░ LOGOS DE CONFIANÇA ░░░ -->
+    <section class="trust-logos">
+      <div class="container">
+        <p class="trust-logos__label">Negócios que já saíram do amadorismo</p>
+        <div class="trust-logos__grid">
+          <div class="trust-logo-item"><i class="fas fa-store"></i> Boutique Luna</div>
+          <div class="trust-logo-item"><i class="fas fa-dumbbell"></i> AcademiaFit</div>
+          <div class="trust-logo-item"><i class="fas fa-utensils"></i> Restaurante Belo</div>
+          <div class="trust-logo-item"><i class="fas fa-briefcase"></i> Consultoria VS</div>
+          <div class="trust-logo-item"><i class="fas fa-home"></i> Imobiliária Sur</div>
+          <div class="trust-logo-item"><i class="fas fa-heartbeat"></i> Clínica Vida+</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░░ SEÇÃO DE DOR ░░░ -->
+    <section class="pain-section" id="dor">
+      <div class="container">
+        <div class="section-label">Reconhece alguma dessas situações?</div>
+        <h2 class="section-headline">Sem um site profissional, <span class="text-danger">você está perdendo dinheiro</span> agora mesmo.</h2>
+        <div class="pain-grid">
+          <div class="pain-card">
+            <div class="pain-card__icon"><i class="fas fa-user-slash"></i></div>
+            <h3>Clientes vão ao concorrente</h3>
+            <p>Quando pesquisam online e encontram um site bonito do seu concorrente — e o seu parece feito nos anos 2000 — eles escolhem quem parece mais profissional.</p>
+          </div>
+          <div class="pain-card">
+            <div class="pain-card__icon"><i class="fas fa-mobile-screen-button"></i></div>
+            <h3>Site que não abre no celular</h3>
+            <p>Mais de 80% das pesquisas são feitas pelo celular. Se seu site quebra ou demora pra carregar, o visitante sai em 3 segundos e nunca mais volta.</p>
+          </div>
+          <div class="pain-card">
+            <div class="pain-card__icon"><i class="fas fa-comment-slash"></i></div>
+            <h3>Nenhum contato chegando</h3>
+            <p>Você tem um site, mas ele não gera leads, não tem formulários que funcionam, não tem botão do WhatsApp. Visitas viram zero reais.</p>
+          </div>
+          <div class="pain-card">
+            <div class="pain-card__icon"><i class="fas fa-triangle-exclamation"></i></div>
+            <h3>Parece pouco confiável</h3>
+            <p>Clientes que chegam ao seu site suspendem a compra porque o site parece abandonado. Credibilidade zero = vendas zero.</p>
+          </div>
+          <div class="pain-card">
+            <div class="pain-card__icon"><i class="fas fa-gears"></i></div>
+            <h3>Tentou fazer sozinho e não deu</h3>
+            <p>Horas perdidas no Wix, no WordPress ou no Canva. Resultado: algo que envergonha ao mostrar para clientes. Tempo e energia desperdiçados.</p>
+          </div>
+          <div class="pain-card">
+            <div class="pain-card__icon"><i class="fas fa-dollar-sign"></i></div>
+            <h3>Pagou caro e não entregaram</h3>
+            <p>Contratou alguém, gastou uma fortuna, esperou meses. O site entregue era genérico, lento e você nunca mais achou o "designer" depois.</p>
+          </div>
+        </div>
+        <div class="pain-section__bridge">
+          <div class="bridge-line"></div>
+          <div class="bridge-text">
+            <strong>Existe uma saída.</strong> E ela é mais simples e acessível do que você imagina.
+          </div>
+          <div class="bridge-line"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░░ SEÇÃO DE SOLUÇÃO ░░░ -->
+    <section class="solution-section" id="solucao">
+      <div class="container">
+        <div class="section-label">A solução definitiva</div>
+        <h2 class="section-headline">Um site profissional que <span class="gradient-text">trabalha por você</span> 24 horas por dia.</h2>
+        <p class="section-sub">Nós cuidamos de tudo — do design à publicação — para você focar no que realmente importa: crescer o seu negócio.</p>
+        <div class="solution-grid">
+          <div class="solution-visual">
+            <div class="solution-screen">
+              <div class="ss-bar"></div>
+              <div class="ss-hero-block">
+                <div class="ss-title"></div>
+                <div class="ss-subtitle"></div>
+                <div class="ss-cta"></div>
+              </div>
+              <div class="ss-metrics">
+                <div class="ss-metric">
+                  <span class="ss-metric-val" data-target="340">0</span><span>%</span>
+                  <small>mais contatos</small>
+                </div>
+                <div class="ss-metric">
+                  <span class="ss-metric-val" data-target="7">0</span><span>x</span>
+                  <small>mais credibilidade</small>
+                </div>
+                <div class="ss-metric">
+                  <span class="ss-metric-val" data-target="98">0</span><span>%</span>
+                  <small>satisfação</small>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="solution-benefits">
+            <div class="benefit-item" data-delay="0">
+              <div class="benefit-item__check"><i class="fas fa-check"></i></div>
+              <div>
+                <h4>Design moderno e personalizado</h4>
+                <p>Criado especificamente para o seu negócio, não um template genérico que qualquer um usa.</p>
+              </div>
+            </div>
+            <div class="benefit-item" data-delay="100">
+              <div class="benefit-item__check"><i class="fas fa-check"></i></div>
+              <div>
+                <h4>100% responsivo — perfeito no celular</h4>
+                <p>Testado em todos os dispositivos para que nenhum cliente seja perdido por falha de exibição.</p>
+              </div>
+            </div>
+            <div class="benefit-item" data-delay="200">
+              <div class="benefit-item__check"><i class="fas fa-check"></i></div>
+              <div>
+                <h4>Velocidade de carregamento otimizada</h4>
+                <p>Sites rápidos convertem mais. Otimizamos cada detalhe para máxima performance.</p>
+              </div>
+            </div>
+            <div class="benefit-item" data-delay="300">
+              <div class="benefit-item__check"><i class="fas fa-check"></i></div>
+              <div>
+                <h4>SEO básico configurado</h4>
+                <p>Seu site aparece nas pesquisas do Google para atrair clientes organicamente — sem pagar por anúncios.</p>
+              </div>
+            </div>
+            <div class="benefit-item" data-delay="400">
+              <div class="benefit-item__check"><i class="fas fa-check"></i></div>
+              <div>
+                <h4>Integração WhatsApp + formulários</h4>
+                <p>Botão de contato direto, formulários que funcionam e capturam leads 24h por dia.</p>
+              </div>
+            </div>
+            <div class="benefit-item" data-delay="500">
+              <div class="benefit-item__check"><i class="fas fa-check"></i></div>
+              <div>
+                <h4>Entrega rápida e sem enrolação</h4>
+                <p>Sem esperar meses. Seu site fica pronto em até 7 dias úteis após a aprovação do briefing.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░░ COMO FUNCIONA ░░░ -->
+    <section class="how-section" id="como-funciona">
+      <div class="container">
+        <div class="section-label">Processo simples</div>
+        <h2 class="section-headline">Do <span class="gradient-text">zero ao ar</span> em 4 etapas</h2>
+        <p class="section-sub">Sem complicação, sem enrolação. Você não precisa entender nada de tecnologia.</p>
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-card__number">01</div>
+            <div class="step-card__icon"><i class="fas fa-comments"></i></div>
+            <h3>Briefing rápido</h3>
+            <p>Você responde um formulário simples sobre o seu negócio, cores, estilo e objetivos. Leva menos de 10 minutos.</p>
+          </div>
+          <div class="step-connector"><i class="fas fa-arrow-right"></i></div>
+          <div class="step-card">
+            <div class="step-card__number">02</div>
+            <div class="step-card__icon"><i class="fas fa-pen-ruler"></i></div>
+            <h3>Design & desenvolvimento</h3>
+            <p>Nossa equipe cria o layout e desenvolve seu site com as melhores práticas de design e conversão.</p>
+          </div>
+          <div class="step-connector"><i class="fas fa-arrow-right"></i></div>
+          <div class="step-card">
+            <div class="step-card__number">03</div>
+            <div class="step-card__icon"><i class="fas fa-eye"></i></div>
+            <h3>Revisão e ajustes</h3>
+            <p>Você revisa tudo, solicita ajustes e a gente refina até que fique exatamente como você imaginou.</p>
+          </div>
+          <div class="step-connector"><i class="fas fa-arrow-right"></i></div>
+          <div class="step-card">
+            <div class="step-card__number">04</div>
+            <div class="step-card__icon"><i class="fas fa-rocket"></i></div>
+            <h3>Publicação ao ar</h3>
+            <p>Site publicado, domínio configurado e você começa a receber contatos de clientes imediatamente.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░░ PORTFÓLIO ░░░ -->
+    <section class="portfolio-section" id="portfolio">
+      <div class="container">
+        <div class="section-label">Resultados reais</div>
+        <h2 class="section-headline">Veja o que <span class="gradient-text">entregamos</span> para nossos clientes</h2>
+        <div class="portfolio-grid">
+          <div class="portfolio-card" data-category="landing">
+            <div class="portfolio-card__img">
+              <div class="portfolio-mock portfolio-mock--1">
+                <div class="pm-nav"></div>
+                <div class="pm-hero pm-hero--1"></div>
+                <div class="pm-cta"></div>
+              </div>
+              <div class="portfolio-card__overlay">
+                <span class="portfolio-tag">Landing Page</span>
+              </div>
+            </div>
+            <div class="portfolio-card__info">
+              <h4>Consultoria Financeira</h4>
+              <div class="portfolio-result"><i class="fas fa-arrow-trend-up"></i> +280% em captação de leads</div>
+            </div>
+          </div>
+          <div class="portfolio-card" data-category="institucional">
+            <div class="portfolio-card__img">
+              <div class="portfolio-mock portfolio-mock--2">
+                <div class="pm-nav"></div>
+                <div class="pm-hero pm-hero--2"></div>
+                <div class="pm-cards"><div></div><div></div><div></div></div>
+              </div>
+              <div class="portfolio-card__overlay">
+                <span class="portfolio-tag">Site Institucional</span>
+              </div>
+            </div>
+            <div class="portfolio-card__info">
+              <h4>Clínica Estética</h4>
+              <div class="portfolio-result"><i class="fas fa-arrow-trend-up"></i> +410% em agendamentos online</div>
+            </div>
+          </div>
+          <div class="portfolio-card" data-category="ecommerce">
+            <div class="portfolio-card__img">
+              <div class="portfolio-mock portfolio-mock--3">
+                <div class="pm-nav"></div>
+                <div class="pm-grid"><div></div><div></div><div></div><div></div></div>
+              </div>
+              <div class="portfolio-card__overlay">
+                <span class="portfolio-tag">Site + Catálogo</span>
+              </div>
+            </div>
+            <div class="portfolio-card__info">
+              <h4>Loja de Moda</h4>
+              <div class="portfolio-result"><i class="fas fa-arrow-trend-up"></i> +190% em pedidos via WhatsApp</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░░ PLANOS ░░░ -->
+    <section class="plans-section" id="planos">
+      <div class="plans-section__bg"></div>
+      <div class="container">
+        <div class="section-label">Escolha seu plano</div>
+        <h2 class="section-headline">Investimento que se <span class="gradient-text">paga no primeiro mês</span></h2>
+        <p class="section-sub">Preço justo, resultado garantido. Sem taxas escondidas, sem surpresas.</p>
+
+        <!-- Toggle mensal/anual -->
+        <div class="billing-toggle">
+          <span class="billing-toggle__label" id="lblMonthly">Mensal</span>
+          <button class="toggle-switch" id="billingToggle" aria-label="Alternar período de cobrança">
+            <span class="toggle-switch__knob"></span>
+          </button>
+          <span class="billing-toggle__label" id="lblAnnual">Anual <span class="badge-save">-20%</span></span>
+        </div>
+
+        <div class="plans-grid">
+
+          <!-- PLANO STARTER -->
+          <div class="plan-card" id="planStarter">
+            <div class="plan-card__header">
+              <div class="plan-icon"><i class="fas fa-seedling"></i></div>
+              <h3 class="plan-name">Starter</h3>
+              <p class="plan-tagline">Para quem está começando e quer presença profissional online agora.</p>
+            </div>
+            <div class="plan-card__price">
+              <div class="price-wrapper">
+                <span class="price-from">por apenas</span>
+                <div class="price-main">
+                  <span class="price-currency">R$</span>
+                  <span class="price-value" data-monthly="197" data-annual="157">197</span>
+                  <span class="price-period">/mês</span>
+                </div>
+                <span class="price-annual-note" style="display:none;">cobrado anualmente (R$ 1.884/ano)</span>
+              </div>
+            </div>
+            <ul class="plan-features">
+              <li><i class="fas fa-check"></i> Site de até 5 páginas</li>
+              <li><i class="fas fa-check"></i> Design personalizado e responsivo</li>
+              <li><i class="fas fa-check"></i> Domínio .com.br incluso no 1º ano</li>
+              <li><i class="fas fa-check"></i> Hospedagem inclusa</li>
+              <li><i class="fas fa-check"></i> Botão WhatsApp + formulário de contato</li>
+              <li><i class="fas fa-check"></i> Certificado SSL (https)</li>
+              <li><i class="fas fa-check"></i> SEO básico configurado</li>
+              <li><i class="fas fa-check"></i> Entrega em até 7 dias úteis</li>
+              <li><i class="fas fa-check"></i> 1 revisão mensal de conteúdo</li>
+              <li class="plan-features__no"><i class="fas fa-times"></i> Landing Page de alta conversão</li>
+              <li class="plan-features__no"><i class="fas fa-times"></i> Integração com Google Analytics</li>
+              <li class="plan-features__no"><i class="fas fa-times"></i> Suporte prioritário</li>
+            </ul>
+            <a href="https://wa.me/5511953429077?text=Ol%C3%A1%2C%20gostaria%20de%20escolher%20um%20plano" target="_blank" rel="noopener" class="btn btn--outline btn--full plan-cta">
+              <i class="fab fa-whatsapp"></i> Começar com o Starter
+            </a>
+            <p class="plan-guarantee"><i class="fas fa-shield-alt"></i> Garantia de 7 dias ou seu dinheiro de volta</p>
+          </div>
+
+          <!-- PLANO PRO (DESTAQUE) -->
+          <div class="plan-card plan-card--featured" id="planPro">
+            <div class="plan-card__badge">⭐ Mais escolhido</div>
+            <div class="plan-card__header">
+              <div class="plan-icon"><i class="fas fa-crown"></i></div>
+              <h3 class="plan-name">Pro</h3>
+              <p class="plan-tagline">Para negócios sérios que querem escalar e dominar o mercado online.</p>
+            </div>
+            <div class="plan-card__price">
+              <div class="price-wrapper">
+                <span class="price-from">por apenas</span>
+                <div class="price-main">
+                  <span class="price-currency">R$</span>
+                  <span class="price-value" data-monthly="397" data-annual="317">397</span>
+                  <span class="price-period">/mês</span>
+                </div>
+                <span class="price-annual-note" style="display:none;">cobrado anualmente (R$ 3.804/ano)</span>
+              </div>
+            </div>
+            <ul class="plan-features">
+              <li><i class="fas fa-check"></i> Site de até 10 páginas</li>
+              <li><i class="fas fa-check"></i> Design premium e responsivo</li>
+              <li><i class="fas fa-check"></i> Domínio .com.br incluso no 1º ano</li>
+              <li><i class="fas fa-check"></i> Hospedagem inclusa</li>
+              <li><i class="fas fa-check"></i> Botão WhatsApp + formulário avançado</li>
+              <li><i class="fas fa-check"></i> Certificado SSL (https)</li>
+              <li><i class="fas fa-check"></i> SEO avançado + sitemap</li>
+              <li><i class="fas fa-check"></i> Entrega em até 7 dias úteis</li>
+              <li><i class="fas fa-check"></i> Landing Page de alta conversão</li>
+              <li><i class="fas fa-check"></i> Google Analytics + Pixel Meta</li>
+              <li><i class="fas fa-check"></i> Revisões ilimitadas no 1º mês</li>
+              <li><i class="fas fa-check"></i> Suporte prioritário via WhatsApp</li>
+            </ul>
+            <a href="https://wa.me/5511953429077?text=Ol%C3%A1%2C%20gostaria%20de%20escolher%20um%20plano" target="_blank" rel="noopener" class="btn btn--primary btn--full plan-cta pulse-btn">
+              <i class="fab fa-whatsapp"></i> Quero o Plano Pro
+            </a>
+            <p class="plan-guarantee"><i class="fas fa-shield-alt"></i> Garantia de 7 dias ou seu dinheiro de volta</p>
+            <div class="plan-card__urgency">
+              <i class="fas fa-fire"></i>
+              <span id="proSlotsText">Apenas <strong>2 vagas</strong> disponíveis este mês</span>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="plans-note">
+          <i class="fas fa-lock"></i>
+          Pagamento 100% seguro. Cancelamento a qualquer momento. Sem fidelidade obrigatória.
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░░ COMPARATIVO ░░░ -->
+    <section class="compare-section">
+      <div class="container">
+        <div class="section-label">Por que a Site Criativos?</div>
+        <h2 class="section-headline">Você poderia tentar outras opções. <span class="text-danger">Mas veja o que acontece:</span></h2>
+        <div class="compare-table-wrap">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>Critério</th>
+                <th class="col-bad"><i class="fas fa-tools"></i> Freelancer desconhecido</th>
+                <th class="col-bad"><i class="fas fa-puzzle-piece"></i> Construtor "faça você mesmo"</th>
+                <th class="col-good"><i class="fas fa-star"></i> Site Criativos</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Tempo de entrega</td>
+                <td><span class="tag-bad">1 a 3 meses</span></td>
+                <td><span class="tag-bad">Você decide (sem experiência)</span></td>
+                <td><span class="tag-good">Até 7 dias úteis</span></td>
+              </tr>
+              <tr>
+                <td>Design profissional</td>
+                <td><span class="tag-warn">Depende do sorteio</span></td>
+                <td><span class="tag-bad">Templates genéricos</span></td>
+                <td><span class="tag-good">100% personalizado</span></td>
+              </tr>
+              <tr>
+                <td>Responsividade mobile</td>
+                <td><span class="tag-warn">Nem sempre</span></td>
+                <td><span class="tag-warn">Parcial</span></td>
+                <td><span class="tag-good">Garantida</span></td>
+              </tr>
+              <tr>
+                <td>SEO e performance</td>
+                <td><span class="tag-bad">Raramente incluso</span></td>
+                <td><span class="tag-bad">Não configurado</span></td>
+                <td><span class="tag-good">Incluso e otimizado</span></td>
+              </tr>
+              <tr>
+                <td>Suporte contínuo</td>
+                <td><span class="tag-bad">Desaparece</span></td>
+                <td><span class="tag-bad">Você por conta própria</span></td>
+                <td><span class="tag-good">Suporte ativo mensal</span></td>
+              </tr>
+              <tr>
+                <td>Garantia</td>
+                <td><span class="tag-bad">Nenhuma</span></td>
+                <td><span class="tag-bad">Nenhuma</span></td>
+                <td><span class="tag-good">7 dias de garantia</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░░ DEPOIMENTOS ░░░ -->
+    <section class="testimonials-section" id="depoimentos">
+      <div class="container">
+        <div class="section-label">Prova social</div>
+        <h2 class="section-headline">O que nossos clientes <span class="gradient-text">falam sobre nós</span></h2>
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <p>"Em menos de uma semana eu já tinha um site incrível no ar. Antes, eu enviava clientes para o Instagram e muitos desistiam. Agora tenho formulário, portfólio e WhatsApp integrados. Triplicou os contatos!"</p>
+            <div class="testimonial-card__author">
+              <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Ana Clara" />
+              <div>
+                <strong>Ana Clara M.</strong>
+                <span>Fotógrafa profissional — São Paulo, SP</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card testimonial-card--featured">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <p>"Tentei fazer meu site sozinha por 3 meses e nunca ficou bom. Contratei a WebPro e em 5 dias úteis estava publicado, lindo e funcionando perfeitamente no celular. Não tem comparação. Vale cada centavo!"</p>
+            <div class="testimonial-card__author">
+              <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Fernanda S." />
+              <div>
+                <strong>Fernanda S.</strong>
+                <span>Nutricionista — Belo Horizonte, MG</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <p>"Minha empresa parecia amadora. Depois do site novo, os clientes passaram a nos levar mais a sério. Fechamos um contrato grande logo na primeira semana. O investimento se pagou imediatamente."</p>
+            <div class="testimonial-card__author">
+              <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Ricardo T." />
+              <div>
+                <strong>Ricardo T.</strong>
+                <span>CEO, Construtora RT — Curitiba, PR</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <p>"A landing page que eles fizeram para minha campanha converteu 4x mais do que o que eu usava antes. Excelente trabalho, atenção aos detalhes e suporte incrível. Recomendo demais!"</p>
+            <div class="testimonial-card__author">
+              <img src="https://randomuser.me/api/portraits/men/54.jpg" alt="Marcos L." />
+              <div>
+                <strong>Marcos L.</strong>
+                <span>Gestor de tráfego — Rio de Janeiro, RJ</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <p>"Achei que seria complicado, mas o processo foi super simples. Preenchi o briefing, eles criaram tudo e só precisei dar minha aprovação. Perfeito para quem não tem tempo nem paciência para tecnologia."</p>
+            <div class="testimonial-card__author">
+              <img src="https://randomuser.me/api/portraits/women/26.jpg" alt="Juliana R." />
+              <div>
+                <strong>Juliana R.</strong>
+                <span>Personal Trainer — Florianópolis, SC</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <p>"Finalmente um serviço sério. Cumpriram o prazo, o site ficou bonito e funcional, e o suporte sempre responde rápido. Já indiquei para 4 amigos e todos ficaram satisfeitos também."</p>
+            <div class="testimonial-card__author">
+              <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="Paulo H." />
+              <div>
+                <strong>Paulo H.</strong>
+                <span>Advogado — Brasília, DF</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░░ FAQ ░░░ -->
+    <section class="faq-section" id="faq">
+      <div class="container">
+        <div class="section-label">Dúvidas frequentes</div>
+        <h2 class="section-headline">Tudo que você precisa saber <span class="gradient-text">antes de decidir</span></h2>
+        <div class="faq-grid">
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              Não entendo nada de tecnologia. Consigo usar?
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Sim, 100%! Você não precisa saber absolutamente nada de tecnologia. Nós cuidamos de tudo — hospedagem, domínio, publicação e configuração. Você só precisa nos contar sobre o seu negócio e aprovar o resultado.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              Quanto tempo leva para meu site ficar pronto?
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Após a aprovação do briefing e confirmação do pagamento, seu site fica pronto em até 7 dias úteis. Em casos de projetos mais simples, costumamos entregar antes desse prazo.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              Posso cancelar quando quiser?
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Sim. Não temos fidelidade mínima obrigatória. Você pode cancelar a qualquer momento, sem multa. E se cancelar nos primeiros 7 dias, devolvemos 100% do valor pago.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              O que acontece com meu site se eu cancelar?
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              <p>O site fica no ar normalmente durante o período pago. Após o cancelamento, entregamos todos os arquivos do seu site para você, podendo migrar para qualquer outra hospedagem.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              Já tenho um domínio. Posso usar?
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Claro! Se você já tem um domínio registrado, configuramos tudo para apontar para o seu novo site sem nenhum custo adicional. O domínio incluso no plano é opcional.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              Posso pedir alterações depois que o site estiver pronto?
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Sim! No plano Starter, incluímos 1 revisão mensal de conteúdo. No plano Pro, as revisões são ilimitadas no primeiro mês e incluímos suporte prioritário contínuo para atualizações.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              Como funciona a garantia de 7 dias?
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Se por qualquer motivo você não ficar satisfeito nos primeiros 7 dias após a entrega do site, devolvemos 100% do valor. Sem questionamentos, sem burocracia.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              Quais formas de pagamento vocês aceitam?
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Aceitamos Pix, cartão de crédito (em até 12x) e boleto bancário. O pagamento é processado em ambiente 100% seguro.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░░ SEÇÃO DE CONTATO / CTA FINAL ░░░ -->
+    <section class="contact-section" id="contato">
+      <div class="contact-section__bg"></div>
+      <div class="container contact-section__inner">
+        <div class="contact-content">
+          <div class="section-label" style="color:rgba(255,255,255,0.7);">Vamos começar?</div>
+          <h2 class="contact-headline">Pronto para ter um site que <span class="gradient-text">realmente vende?</span></h2>
+          <p class="contact-sub">Preencha o formulário ao lado e nossa equipe entra em contato em até <strong>2 horas</strong> para iniciar o seu projeto.</p>
+          <div class="contact-trust">
+            <div class="contact-trust-item"><i class="fas fa-shield-alt"></i> 7 dias de garantia</div>
+            <div class="contact-trust-item"><i class="fas fa-rocket"></i> Entrega em 7 dias</div>
+            <div class="contact-trust-item"><i class="fas fa-headset"></i> Suporte ativo</div>
+            <div class="contact-trust-item"><i class="fas fa-lock"></i> Dados 100% seguros</div>
+          </div>
+        </div>
+        <div class="contact-form-card">
+          <h3>Fale conosco agora</h3>
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name">Seu nome *</label>
+              <input type="text" id="name" name="name" placeholder="João Silva" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Seu e-mail *</label>
+              <input type="email" id="email" name="email" placeholder="joao@empresa.com.br" required />
+            </div>
+            <div class="form-group">
+              <label for="whatsapp">WhatsApp *</label>
+              <input type="tel" id="whatsapp" name="whatsapp" placeholder="(11) 99999-9999" required />
+            </div>
+            <div class="form-group">
+              <label for="plan">Plano de interesse *</label>
+              <select id="plan" name="plan" required>
+                <option value="">Selecione um plano...</option>
+                <option value="starter">Starter — R$ 197/mês</option>
+                <option value="pro">Pro — R$ 397/mês ⭐ Mais escolhido</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="business">Fale sobre seu negócio</label>
+              <textarea id="business" name="business" placeholder="Ex: Sou fotógrafa e preciso de um site para mostrar meu portfólio e receber clientes..." rows="3"></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full btn--lg pulse-btn" id="submitBtn">
+              <i class="fas fa-whatsapp"></i> Quero meu site profissional!
+            </button>
+            <p class="form-note"><i class="fas fa-lock"></i> Seus dados estão 100% seguros. Nunca fazemos spam.</p>
+          </form>
+          <div class="form-success" id="formSuccess" style="display:none;">
+            <div class="form-success__icon"><i class="fas fa-check-circle"></i></div>
+            <h4>Mensagem enviada com sucesso!</h4>
+            <p>Nossa equipe entrará em contato em até 2 horas via WhatsApp. Fique atento! 🚀</p>
+            <a href="https://wa.me/5511953429077?text=Ol%C3%A1%2C%20gostaria%20de%20escolher%20um%20plano" target="_blank" class="btn btn--primary btn--full">
+              <i class="fab fa-whatsapp"></i> Falar agora no WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ░░░ FOOTER ░░░ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#" class="navbar__logo">
+          <span class="logo-icon"><i class="fas fa-wand-magic-sparkles"></i></span>
+          <span class="logo-text">Site<strong>Criativos</strong></span>
+        </a>
+        <p>Transformamos negócios com sites profissionais que convertem visitantes em clientes.</p>
+        <div class="footer__social">
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://wa.me/5511953429077" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        </div>
+      </div>
+      <div class="footer__links">
+        <div class="footer__col">
+          <h4>Serviços</h4>
+          <a href="#planos">Plano Starter</a>
+          <a href="#planos">Plano Pro</a>
+          <a href="#portfolio">Portfólio</a>
+        </div>
+        <div class="footer__col">
+          <h4>Informações</h4>
+          <a href="#como-funciona">Como funciona</a>
+          <a href="#faq">Perguntas frequentes</a>
+          <a href="#contato">Contato</a>
+        </div>
+        <div class="footer__col">
+          <h4>Contato</h4>
+          <a href="mailto:sitecriativos@gmail.com"><i class="fas fa-envelope"></i> sitecriativos@gmail.com</a>
+          <a href="https://wa.me/5511953429077?text=Ol%C3%A1%2C%20gostaria%20de%20escolher%20um%20plano" target="_blank"><i class="fab fa-whatsapp"></i> (11) 95342-9077</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <p>© 2026 Site Criativos — Todos os direitos reservados.</p>
+        <p>sitecriativos@gmail.com | (11) 95342-9077 | Política de Privacidade</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ░░░ BOTÃO FLUTUANTE WHATSAPP ░░░ -->
+  <a href="https://wa.me/5511953429077?text=Ol%C3%A1%2C%20gostaria%20de%20escolher%20um%20plano" target="_blank" class="whatsapp-float" aria-label="Falar no WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span class="whatsapp-float__tooltip">Fale conosco agora!</span>
+  </a>
+
+  <!-- ░░░ BACK TO TOP ░░░ -->
+  <button class="back-to-top" id="backToTop" aria-label="Voltar ao topo">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
